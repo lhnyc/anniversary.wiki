@@ -1,1 +1,1 @@
-@copy 2018
+copyright 2018
